@@ -1,6 +1,6 @@
 {
   "name": "@sidequestboy/code-style",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Shared ESLint and Prettier config",
   "license": "MIT",
   "type": "module",
@@ -9,15 +9,29 @@
     "url": "git+https://github.com/sidequestboy/code-style.git"
   },
   "exports": {
-    "./attribute-order": "./attribute-order.js",
-    "./eslint": "./eslint/index.js",
-    "./eslint/next": "./eslint/next.js",
-    "./prettier": "./prettier.js"
+    "./attribute-order": {
+      "types": "./attribute-order.d.ts",
+      "default": "./attribute-order.js"
+    },
+    "./eslint": {
+      "types": "./eslint/index.d.ts",
+      "default": "./eslint/index.js"
+    },
+    "./eslint/next": {
+      "types": "./eslint/next.d.ts",
+      "default": "./eslint/next.js"
+    },
+    "./prettier": {
+      "types": "./prettier.d.ts",
+      "default": "./prettier.js"
+    }
   },
   "files": [
     "attribute-order.js",
+    "attribute-order.d.ts",
     "eslint",
-    "prettier.js"
+    "prettier.js",
+    "prettier.d.ts"
   ],
   "dependencies": {
     "eslint-plugin-perfectionist": "^5.14.0"
