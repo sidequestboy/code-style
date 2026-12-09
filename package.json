@@ -1,0 +1,36 @@
+{
+  "name": "@sidequestboy/code-style",
+  "version": "0.1.0",
+  "description": "Shared ESLint and Prettier config",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sidequestboy/code-style.git"
+  },
+  "exports": {
+    "./attribute-order": "./attribute-order.js",
+    "./eslint": "./eslint/index.js",
+    "./eslint/next": "./eslint/next.js",
+    "./prettier": "./prettier.js"
+  },
+  "files": [
+    "attribute-order.js",
+    "eslint",
+    "prettier.js"
+  ],
+  "dependencies": {
+    "eslint-plugin-perfectionist": "^5.14.0",
+    "prettier-plugin-organize-attributes": "^1.0.0"
+  },
+  "peerDependencies": {
+    "eslint": ">=9",
+    "eslint-config-next": ">=16",
+    "prettier": "^3"
+  },
+  "peerDependenciesMeta": {
+    "eslint-config-next": {
+      "optional": true
+    }
+  }
+}
