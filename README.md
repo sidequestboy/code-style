@@ -2,8 +2,10 @@
 
 Shared ESLint and Prettier config.
 
-Attribute order (JSX via ESLint, HTML/Vue/Angular via Prettier) is defined once
-in [`attribute-order.js`](./attribute-order.js):
+JSX attribute order is enforced by ESLint (`perfectionist/sort-jsx-props`,
+auto-fixable with `eslint --fix`) and defined in
+[`attribute-order.js`](./attribute-order.js). Prettier only formats; it does not
+reorder attributes.
 
 1. Identifiers: `id`, `class`, `name`
 2. Core functional: `type`, `href`, `src`, `for`, `action`, `method`

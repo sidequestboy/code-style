@@ -1,6 +1,6 @@
-// Single source of truth for attribute order, shared by the ESLint (JSX) and
-// Prettier (HTML/Vue/Angular) configs. Patterns are matched case-insensitively
-// and cover both HTML and JSX spellings (class/className, for/htmlFor, ...).
+// Attribute order enforced by the ESLint config. Patterns are matched
+// case-insensitively and cover both HTML and JSX spellings
+// (class/className, for/htmlFor, ...).
 // Groups are ordered as listed; attributes within a group are sorted
 // alphabetically. A group without a pattern collects everything unmatched.
 export const attributeGroups = [
